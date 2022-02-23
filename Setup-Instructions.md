@@ -12,6 +12,12 @@ the [Anaconda](https://www.anaconda.com/products/individual#Downloads) site and 
     - Open the newly installed "Anaconda Navigator" and launch Jupyter Notebook from there
     - Open your command line and run `jupyter notebook`
 3. Once Jupyter is running, you'll be able to access Jupyter by opening your browser and going to http://localhost:8888/.
+4. You can either install the required Python packages as we go along or import them using a `requirements.txt` file with the following content:
+```
+beautifulsoup4>=4.6.0
+python-dateutil>=2.6.1
+requests>=2.18.4
+```
 
 ## Setup Notebooks for Workshop
 
