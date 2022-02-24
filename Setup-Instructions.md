@@ -4,6 +4,13 @@ Please follow one of the two methods of getting Jupyter Notebooks up and running
 ## Getting Jupyter Notebooks Up and Running
 ### Option 1: Using Jupyter Notebooks through Google Colab (Preferred)
 
+1. With a Google account head to [Google Colab](https://colab.research.google.com/) and sign in.
+2. Head to the GitHub tab and enter the repository URL: https://github.com/akapl0/PML_Web_scraping.
+3. Choose the appropriate repository in the Dropdown menu (`PML_Web_scraping`) and it should automatically choose the `main` branch.
+4. Click on the `Intro_to_Python_for_R_Users_Skeleton.ipynb` file to open it in Google Colab. This will simply pull the Python notebook from GitHub, but you are unable to save any changes. To be able to do so, create a copy of the file by clicking `File -> Save a copy in Drive` in the menu bar.
+5. Now open the second notebook file `Scraper_Skeleton.ipynb` by clicking `File -> Open notebook and following the same procedure as in step 4 to save a copy in Drive.
+6. That's all you need to do for now, but feel free to play around more if you want to.
+
 ### Option 2: Installing Jupyter Notebooks through Anaconda
 
 1. Download the Anaconda distribution of Python 3 from
